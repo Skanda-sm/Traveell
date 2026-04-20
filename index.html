@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Tours and Holiday Packages | World tours | ShubSafar.com</title>
+    <meta name="description" content="Plan your holidays with a world-class travel company. Explore the best Honeymoon, Family, and Group tour packages.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="top-bar">
+            <div class="container top-bar-inner">
+                <div class="logo">
+                    <a href="index.html" style="display:flex; align-items:center; text-decoration:none;">
+                        <img src="assets/shubsafar_logo.png" alt="ShubSafar Logo" style="height:65px; width:65px; object-fit:cover; border-radius:50%; outline: 3px solid white; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+                    </a>
+                </div>
+                
+                <div style="display: flex; align-items: center;">
+                    <div class="search-container">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search for destination, e.g., Karnataka">
+                    </div>
+                    <button id="mainSearchBtn" style="background:var(--primary-red); color:white; border:none; border-radius:4px; padding:12px 20px; font-weight:bold; font-size:15px; cursor:pointer; margin-left:10px;">Search</button>
+                </div>
+
+                <div class="top-nav-items">
+                    <div class="info-item">
+                        <i class="fas fa-gem"></i>
+                        <span>All Group Tours<br><small>Family Tours</small></span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone-alt"></i>
+                        <strong>88844 47931</strong>
+                    </div>
+                    <button class="book-expert-btn" id="bookExpertBtn">Book With Expert</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bottom-bar">
+            <div class="container">
+                <nav class="main-nav">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="#">GROUP TOURS <i class="fas fa-caret-down"></i></a>
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li><a href="#domestic" class="filter-link" data-filter="india">India Destinations</a></li>
+                                    <li><a href="#international" class="filter-link" data-filter="europe">Europe Tours</a></li>
+                                    <li><a href="#international" class="filter-link" data-filter="asia">South East Asia</a></li>
+                                    <li><a href="#international" class="filter-link" data-filter="america">America & Canada</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#speciality">SPECIALITY TOURS <i class="fas fa-caret-down"></i></a>
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li><a href="#speciality" class="filter-link" data-filter="honeymoon">Honeymoon Special</a></li>
+                                    <li><a href="#speciality" class="filter-link" data-filter="senior">Seniors Special</a></li>
+                                    <li><a href="#speciality" class="filter-link" data-filter="women">Women's Special</a></li>
+                                    <li><a href="#speciality" class="filter-link" data-filter="student">Students Special</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li><a href="#">SHUBSAFAR MICE CORPORATE TOURS</a></li>
+                        <li><a href="#">CUSTOMISE HOLIDAYS</a></li>
+                        <li class="dropdown">
+                            <a href="#">EXPERIENCES <i class="fas fa-caret-down"></i></a>
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li><a href="#">Trekking & Hiking</a></li>
+                                    <li><a href="#">Wildlife Safaris</a></li>
+                                    <li><a href="#">Cruises</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#">DEALS <i class="fas fa-caret-down"></i></a>
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li><a href="#"><i class="fas fa-percentage" style="margin-right: 8px; font-size: 14px;"></i> ALL DEALS</a></li>
+                                    <li><a href="#"><i class="fas fa-clock" style="margin-right: 8px; font-size: 14px;"></i> LAST MINUTE DEALS</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="dropdown">
+                            <a href="#">MORE <i class="fas fa-caret-down"></i></a>
+                            <div class="dropdown-menu">
+                                <ul>
+                                    <li><a href="#">TESTIMONIALS</a></li>
+                                    <li><a href="#">FOREX & REMITTANCES</a></li>
+                                    <li><a href="#">VISA</a></li>
+                                    <li><a href="#">ABOUT US</a></li>
+                                    <li><a href="#">CONTACT</a></li>
+                                    <li><a href="#">ANNUAL REPORTS</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="nav-right">
+                         <a href="#" class="navLoginBtn" id="navLoginBtn">Login / Register</a>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero push-down">
+        <div class="slider-container">
+            <div class="slide active">
+                <img src="assets/chardham_bg_1776318154184.png" alt="Char Dham Himalayas">
+                <div class="slide-content kesari-style">
+                    <h2>Spiritual Journey to Char Dham</h2>
+                    <p>Experience the divine peace of the Himalayas.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="assets/dubai_bg_1776318169632.png" alt="Dubai Cityscape">
+                <div class="slide-content kesari-style">
+                    <h2>Discover the Magic of Dubai</h2>
+                    <p>Modern luxury meets desert wonders.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="assets/india_bg_1776318207761.png" alt="Taj Mahal India">
+                <div class="slide-content kesari-style">
+                    <h2>Colors of India</h2>
+                    <p>Explore heritage and beautiful destinations across India.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="assets/uk_bg_1776318191803.png" alt="London UK">
+                <div class="slide-content kesari-style">
+                    <h2>Best of UK & Europe</h2>
+                    <p>Journey through history and iconic landmarks.</p>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Redesigned Package Section -->
+    <section id="domestic" class="packages-section pt-50 pb-50">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Domestic Tours - India</h2>
+                <p>Discover iconic destinations across India with our group tours!</p>
+            </div>
+            
+            <div class="packages-grid grid-4 cols" id="packageGrid">
+                
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="karnataka mysuru ooty south india">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/mysore.png')"></div>
+                    <div class="card-info">
+                        <h3>Mysuru Ooty Chhota Break</h3>
+                        <p class="tour-meta">Karnataka</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹88,000*</span> <span class="old-price">₹1,10,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="lakshadweep cordelia cruise island beach">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/women_goa.png')"></div>
+                    <div class="card-info">
+                        <h3>Lakshadweep with Cruise</h3>
+                        <p class="tour-meta">Lakshadweep</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹3,59,000*</span> <span class="old-price">₹4,49,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="andaman swaraj dweep beach island">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/andaman.png')"></div>
+                    <div class="card-info">
+                        <h3>Andaman Swaraj Dweep</h3>
+                        <p class="tour-meta">Andaman Islands</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,29,000*</span> <span class="old-price">₹1,61,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="maharashtra jyotirling shirdi temple spiritual">
+                    <div class="duration-badge">7N | 8D</div>
+                    <div class="card-img" style="background-image: url('assets/jyotirling.png')"></div>
+                    <div class="card-info">
+                        <h3>Jyotirling With Shirdi</h3>
+                        <p class="tour-meta">Maharashtra</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,38,000*</span> <span class="old-price">₹1,72,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="gujarat statue of unity nadabet">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/statue_of_unity.png')"></div>
+                    <div class="card-info">
+                        <h3>Statue Of Unity & Nadabet</h3>
+                        <p class="tour-meta">Gujarat</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹84,000*</span> <span class="old-price">₹1,05,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="kerala kumarakom backwaters south india">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/kerala.png')"></div>
+                    <div class="card-info">
+                        <h3>Kerala With Kumarakom</h3>
+                        <p class="tour-meta">Kerala</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,52,000*</span> <span class="old-price">₹1,90,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="rajasthan marwad desert heritage royal">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/women_jaipur.png')"></div>
+                    <div class="card-info">
+                        <h3>Rajasthan Marwad</h3>
+                        <p class="tour-meta">Rajasthan</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,00,000*</span> <span class="old-price">₹1,25,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="north east mesmerising himalayas hills">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/north_east.png')"></div>
+                    <div class="card-info">
+                        <h3>Mesmerising North East</h3>
+                        <p class="tour-meta">North East</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,97,000*</span> <span class="old-price">₹2,46,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Original 4 Domestic Packages Below -->
+
+                <!-- Package -->
+                <div class="kesari-card package-card no-modal" data-search="shimla manali himachal pradesh mountains" onclick="window.location.href='package-details.html'">
+                    <div class="duration-badge">8N | 9D</div>
+                    <div class="card-img" style="background-image: url('assets/chardham_bg_1776318154184.png')"></div>
+                    <div class="card-info">
+                        <h3>Spectacular Shimla Manali</h3>
+                        <p class="tour-meta">2 States | 8 Cities</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹2,16,000*</span> <span class="old-price">₹2,70,000*</span>
+                            </div>
+                            <button class="book-btn no-modal">View Details</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="kashmir honeymoon jammu north india">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/kashmir.png')"></div>
+                    <div class="card-info">
+                        <h3>Kashmir Honeymoon</h3>
+                        <p class="tour-meta">Jammu & Kashmir</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,61,000*</span> <span class="old-price">₹2,01,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package -->
+                <div class="kesari-card package-card" data-search="leh ladakh kargil mountains north">
+                    <div class="duration-badge">8N | 9D</div>
+                    <div class="card-img" style="background-image: url('assets/ladakh.png')"></div>
+                    <div class="card-info">
+                        <h3>Leh Ladakh Kargil</h3>
+                        <p class="tour-meta">Ladakh | 4 Cities</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹2,35,000*</span> <span class="old-price">₹2,94,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- End Original 4 Domestic -->
+            </div>
+            <!-- Dynamic No Results Message -->
+            <div id="noResults" style="display:none; text-align:center; padding: 20px; font-size:18px;">
+                <p>No matching packages found. Please try another destination!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- International Packages Section -->
+    <section id="international" class="packages-section bg-light pt-50 pb-50">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>International Tours - Fly From Your Own City</h2>
+                <p>Plan your Europe & World tour packages with unbeatable deals.</p>
+            </div>
+            
+            <div class="packages-grid grid-4 cols" id="intPackageGrid">
+                <!-- Int Package 1 -->
+                <div class="kesari-card package-card" data-search="europe swiss paris amsterdam uk london">
+                    <div class="duration-badge">11N | 12D</div>
+                    <div class="card-img" style="background-image: url('assets/uk_bg_1776318191803.png')"></div>
+                    <div class="card-info">
+                        <h3>Images Of Europe</h3>
+                        <p class="tour-meta">Swiss, Paris, Amsterdam & UK</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹14,40,000*</span> <span class="old-price">₹18,00,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Int Package 2 -->
+                <div class="kesari-card package-card" data-search="dubai uae abu dhabi theme park middle east">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/dubai_bg_1776318169632.png')"></div>
+                    <div class="card-info">
+                        <h3>Dubai With Abu Dhabi</h3>
+                        <p class="tour-meta">UAE | 2 Theme Parks</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹2,16,000*</span> <span class="old-price">₹2,70,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Int Package 3 -->
+                <div class="kesari-card package-card" data-search="canada alaska america north america nature">
+                    <div class="duration-badge">20N | 21D</div>
+                    <div class="card-img" style="background-image: url('assets/banff.png')"></div>
+                    <div class="card-info">
+                        <h3>Canada Alaska</h3>
+                        <p class="tour-meta">North America</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹23,61,500*</span> <span class="old-price">₹29,52,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Int Package 4 -->
+                <div class="kesari-card package-card" data-search="vietnam bali asia south east asia beach">
+                    <div class="duration-badge">9N | 10D</div>
+                    <div class="card-img" style="background-image: url('assets/halong_bay.png')"></div>
+                    <div class="card-info">
+                        <h3>Best Of Vietnam Bali</h3>
+                        <p class="tour-meta">South East Asia</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹4,89,500*</span> <span class="old-price">₹6,12,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Newly Added Europe Packages -->
+                <!-- Interlaken -->
+                <div class="kesari-card package-card" data-search="international europe interlaken switzerland paradise alps train mountains snow winter">
+                    <div class="duration-badge">7N | 8D</div>
+                    <div class="card-img" style="background-image: url('assets/banff.png')"></div>
+                    <div class="card-info">
+                        <h3>Interlaken – Switzerland’s Paradise</h3>
+                        <p class="tour-meta">Europe Tours</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹10,65,500*</span> <span class="old-price">₹13,32,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paris -->
+                <div class="kesari-card package-card" data-search="international europe paris france city love romance architecture eiffel tower history">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/paris.png')"></div>
+                    <div class="card-info">
+                        <h3>Paris – City of Love</h3>
+                        <p class="tour-meta">Europe Tours</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹6,62,500*</span> <span class="old-price">₹8,28,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Venice -->
+                <div class="kesari-card package-card" data-search="international europe venice italy floating city canals boat gondola romantic water">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/venice.png')"></div>
+                    <div class="card-info">
+                        <h3>Venice – Floating City</h3>
+                        <p class="tour-meta">Europe Tours</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹5,47,000*</span> <span class="old-price">₹6,84,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Santorini -->
+                <div class="kesari-card package-card" data-search="international europe santorini greece dream island sea white architecture beach luxury romance">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/santorini.png')"></div>
+                    <div class="card-info">
+                        <h3>Santorini – Dream Island</h3>
+                        <p class="tour-meta">Europe Tours</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹8,35,000*</span> <span class="old-price">₹10,44,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hallstatt -->
+                <div class="kesari-card package-card" data-search="international europe hallstatt austria fairytale village lake nature scenery town">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/coorg.png')"></div>
+                    <div class="card-info">
+                        <h3>Hallstatt – Fairytale Village</h3>
+                        <p class="tour-meta">Europe Tours</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹4,89,500*</span> <span class="old-price">₹6,12,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Barcelona -->
+                <div class="kesari-card package-card" data-search="international europe barcelona spain art beach city architecture vibrant culture">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/women_mumbai.png')"></div>
+                    <div class="card-info">
+                        <h3>Barcelona – Art + Beach City</h3>
+                        <p class="tour-meta">Europe Tours</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹7,20,000*</span> <span class="old-price">₹9,00,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Amsterdam -->
+                <div class="kesari-card package-card" data-search="international europe amsterdam netherlands canals culture bicycles city windmills">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/amsterdam.png')"></div>
+                    <div class="card-info">
+                        <h3>Amsterdam – Canals & Culture</h3>
+                        <p class="tour-meta">Europe Tours</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹6,05,000*</span> <span class="old-price">₹7,56,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Newly Added South East Asia Packages -->
+                <!-- Bali -->
+                <div class="kesari-card package-card" data-search="international asia south east asia bali indonesia all in one destination culture beach">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/student_bali.png')"></div>
+                    <div class="card-info">
+                        <h3>Bali – Indonesia</h3>
+                        <p class="tour-meta">South East Asia</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹2,16,000*</span> <span class="old-price">₹2,70,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phuket & Krabi -->
+                <div class="kesari-card package-card" data-search="international asia south east asia phuket krabi thailand beach paradise islands">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/women_goa.png')"></div>
+                    <div class="card-info">
+                        <h3>Phuket & Krabi – Thailand</h3>
+                        <p class="tour-meta">South East Asia</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹3,03,500*</span> <span class="old-price">₹3,79,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Singapore -->
+                <div class="kesari-card package-card" data-search="international asia south east asia singapore clean futuristic city modern urban tech">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/women_singapore.png')"></div>
+                    <div class="card-info">
+                        <h3>Singapore – Clean & Futuristic City</h3>
+                        <p class="tour-meta">South East Asia</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹3,59,000*</span> <span class="old-price">₹4,49,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ha Long Bay -->
+                <div class="kesari-card package-card" data-search="international asia south east asia ha long bay vietnam natural wonder cruise islands water">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/halong_bay.png')"></div>
+                    <div class="card-info">
+                        <h3>Ha Long Bay – Vietnam</h3>
+                        <p class="tour-meta">South East Asia</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹2,40,000*</span> <span class="old-price">₹3,00,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Langkawi -->
+                <div class="kesari-card package-card" data-search="international asia south east asia langkawi malaysia peaceful island beach nature relax">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/women_goa.png')"></div>
+                    <div class="card-info">
+                        <h3>Langkawi – Malaysia</h3>
+                        <p class="tour-meta">South East Asia</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹2,01,500*</span> <span class="old-price">₹2,52,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Palawan -->
+                <div class="kesari-card package-card" data-search="international asia south east asia palawan philippines hidden paradise nature islands diving">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/women_goa.png')"></div>
+                    <div class="card-info">
+                        <h3>Palawan – Philippines</h3>
+                        <p class="tour-meta">South East Asia</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹3,31,000*</span> <span class="old-price">₹4,14,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Angkor Wat -->
+                <div class="kesari-card package-card" data-search="international asia south east asia angkor wat cambodia cultural wonder temple history architecture">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/angkor_wat.png')"></div>
+                    <div class="card-info">
+                        <h3>Angkor Wat – Cambodia</h3>
+                        <p class="tour-meta">South East Asia</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,61,000*</span> <span class="old-price">₹2,01,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Newly Added America & Canada Packages -->
+                <!-- New York City -->
+                <div class="kesari-card package-card" data-search="international america usa north america new york city nyc iconic urban experience architecture vibrant">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/nyc.png')"></div>
+                    <div class="card-info">
+                        <h3>New York City – Iconic Urban Experience</h3>
+                        <p class="tour-meta">America & Canada</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹11,23,000*</span> <span class="old-price">₹14,04,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- San Francisco -->
+                <div class="kesari-card package-card" data-search="international america usa north america san francisco scenic tech city golden gate bridge califronia">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/uk_bg_1776318191803.png')"></div>
+                    <div class="card-info">
+                        <h3>San Francisco – Scenic + Tech City</h3>
+                        <p class="tour-meta">America & Canada</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹10,65,500*</span> <span class="old-price">₹13,32,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grand Canyon -->
+                <div class="kesari-card package-card" data-search="international america usa north america grand canyon natural wonder desert rocks red arizona">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/grand_canyon.png')"></div>
+                    <div class="card-info">
+                        <h3>Grand Canyon – Natural Wonder</h3>
+                        <p class="tour-meta">America & Canada</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹9,50,500*</span> <span class="old-price">₹11,88,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Banff National Park -->
+                <div class="kesari-card package-card" data-search="international america canada north america banff national park paradise mountains snow nature lake">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/banff.png')"></div>
+                    <div class="card-info">
+                        <h3>Banff National Park – Paradise</h3>
+                        <p class="tour-meta">America & Canada</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹12,09,500*</span> <span class="old-price">₹15,12,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Niagara Falls -->
+                <div class="kesari-card package-card" data-search="international america usa canada north america niagara falls water border nature wonder">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/niagara_falls.png')"></div>
+                    <div class="card-info">
+                        <h3>Niagara Falls – North America</h3>
+                        <p class="tour-meta">America & Canada</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹8,64,000*</span> <span class="old-price">₹10,80,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Los Angeles -->
+                <div class="kesari-card package-card" data-search="international america usa north america los angeles la beaches hollywood city cinema califronia">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/women_goa.png')"></div>
+                    <div class="card-info">
+                        <h3>Los Angeles – Beaches + Hollywood</h3>
+                        <p class="tour-meta">America & Canada</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹10,08,000*</span> <span class="old-price">₹12,60,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vancouver -->
+                <div class="kesari-card package-card" data-search="international america canada north america vancouver nature city combo urban active views">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/coorg.png')"></div>
+                    <div class="card-info">
+                        <h3>Vancouver – Nature + City Combo</h3>
+                        <p class="tour-meta">America & Canada</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹10,94,500*</span> <span class="old-price">₹13,68,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="noIntResults" style="display:none; text-align:center; padding: 20px; font-size:18px;">
+                <p>No matching international packages found.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speciality Packages Section -->
+    <section id="speciality" class="packages-section pt-50 pb-50">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Speciality Tours - Tailored For You</h2>
+                <p>Exclusive trips built specifically for students, seniors, couples, and women.</p>
+            </div>
+            
+            <div class="packages-grid grid-4 cols" id="specialPackageGrid">
+                
+                <!-- Special Students 1: Rishikesh -->
+                <div class="kesari-card package-card" data-search="student youngsters rishikesh adventure self growth india mountains">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/student_rishikesh.png')"></div>
+                    <div class="card-info">
+                        <h3>Rishikesh – Adventure + Self-Growth</h3>
+                        <p class="tour-meta">Students Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹32,000*</span> <span class="old-price">₹40,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Students 2: Spiti Valley -->
+                <div class="kesari-card package-card" data-search="student youngsters spiti valley survival real adventure india mountains">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/ladakh.png')"></div>
+                    <div class="card-info">
+                        <h3>Spiti Valley – Survival + Real Adventure</h3>
+                        <p class="tour-meta">Students Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹62,000*</span> <span class="old-price">₹77,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Students 3: Kerala -->
+                <div class="kesari-card package-card" data-search="student youngsters kerala nature sustainability learning south india backwaters">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/kerala.png')"></div>
+                    <div class="card-info">
+                        <h3>Kerala – Nature + Sustainability Learning</h3>
+                        <p class="tour-meta">Students Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹79,000*</span> <span class="old-price">₹99,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Students 4: Rajasthan (Jaisalmer) -->
+                <div class="kesari-card package-card" data-search="student youngsters rajasthan jaisalmer culture desert adventure sand india">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/women_jaipur.png')"></div>
+                    <div class="card-info">
+                        <h3>Rajasthan – Culture + Desert Adventure</h3>
+                        <p class="tour-meta">Students Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹53,000*</span> <span class="old-price">₹66,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Students 5: Singapore -->
+                <div class="kesari-card package-card" data-search="student youngsters singapore tech innovation learning city asia">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/women_singapore.png')"></div>
+                    <div class="card-info">
+                        <h3>Singapore – Tech + Innovation Learning</h3>
+                        <p class="tour-meta">Students Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹2,16,000*</span> <span class="old-price">₹2,70,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Students 6: Dubai -->
+                <div class="kesari-card package-card" data-search="student youngsters dubai business modern development middle east entrepreneur">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/women_dubai.png')"></div>
+                    <div class="card-info">
+                        <h3>Dubai – Business + Modern Development</h3>
+                        <p class="tour-meta">Students Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,84,000*</span> <span class="old-price">₹2,30,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Students 7: Bali -->
+                <div class="kesari-card package-card" data-search="student youngsters bali culture creativity indonesia beach learning">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/student_bali.png')"></div>
+                    <div class="card-info">
+                        <h3>Bali – Culture + Creativity</h3>
+                        <p class="tour-meta">Students Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,75,000*</span> <span class="old-price">₹2,19,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special 2: Honeymoon 1 (Maldives) -->
+                <div class="kesari-card package-card" data-search="honeymoon couples romantic maldives beach luxury overwater">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/andaman.png')"></div>
+                    <div class="card-info">
+                        <h3>Maldives – Luxury Overwater Romance</h3>
+                        <p class="tour-meta">Honeymoon Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹6,33,500*</span> <span class="old-price">₹7,92,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special: Honeymoon 2 (Goa) -->
+                <div class="kesari-card package-card" data-search="honeymoon couples romantic goa beach nightlife budget">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/women_goa.png')"></div>
+                    <div class="card-info">
+                        <h3>Goa – Beach + Nightlife</h3>
+                        <p class="tour-meta">Honeymoon Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹66,000*</span> <span class="old-price">₹82,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special: Honeymoon 3 (Manali) -->
+                <div class="kesari-card package-card" data-search="honeymoon couples romantic manali snow mountains">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/banff.png')"></div>
+                    <div class="card-info">
+                        <h3>Manali – Snow & Mountains Romance</h3>
+                        <p class="tour-meta">Honeymoon Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,29,000*</span> <span class="old-price">₹1,61,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special: Honeymoon 4 (Kashmir) -->
+                <div class="kesari-card package-card" data-search="honeymoon couples romantic kashmir heaven on earth">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/kashmir.png')"></div>
+                    <div class="card-info">
+                        <h3>Kashmir – Heaven on Earth</h3>
+                        <p class="tour-meta">Honeymoon Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,75,000*</span> <span class="old-price">₹2,19,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special: Honeymoon 5 (Bali) -->
+                <div class="kesari-card package-card" data-search="honeymoon couples romantic bali culture beach luxury international value">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/student_bali.png')"></div>
+                    <div class="card-info">
+                        <h3>Bali – Culture + Beaches + Luxury</h3>
+                        <p class="tour-meta">Honeymoon Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹3,59,000*</span> <span class="old-price">₹4,49,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Seniors 1: Coorg -->
+                <div class="kesari-card package-card" data-search="senior spiritual coorg relax nature stay comfortable easy">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/coorg.png')"></div>
+                    <div class="card-info">
+                        <h3>Coorg – Relaxing Nature Stay</h3>
+                        <p class="tour-meta">Seniors Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹79,000*</span> <span class="old-price">₹99,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Seniors 2: Char Dham -->
+                <div class="kesari-card package-card" data-search="senior spiritual char dham chardham yatra comfort plan temple religious">
+                    <div class="duration-badge">8N | 9D</div>
+                    <div class="card-img" style="background-image: url('assets/char_dham_yatra.png')"></div>
+                    <div class="card-info">
+                        <h3>Char Dham (Comfort Yatra)</h3>
+                        <p class="tour-meta">Seniors Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹2,16,000*</span> <span class="old-price">₹2,70,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Seniors 3: Kerala -->
+                <div class="kesari-card package-card" data-search="senior spiritual kerala backwaters ayurveda relax south india">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/kerala.png')"></div>
+                    <div class="card-info">
+                        <h3>Kerala – Backwaters & Ayurveda</h3>
+                        <p class="tour-meta">Seniors Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,47,000*</span> <span class="old-price">₹1,84,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Seniors 4: Ooty -->
+                <div class="kesari-card package-card" data-search="senior spiritual ooty easy hill station trip train mountains">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/ooty.png')"></div>
+                    <div class="card-info">
+                        <h3>Ooty – Easy Hill Station Trip</h3>
+                        <p class="tour-meta">Seniors Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹84,000*</span> <span class="old-price">₹1,05,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Seniors 5: Mysore -->
+                <div class="kesari-card package-card" data-search="senior spiritual mysore culture comfort palace historical heritage">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/mysore.png')"></div>
+                    <div class="card-info">
+                        <h3>Mysore – Culture + Comfort</h3>
+                        <p class="tour-meta">Seniors Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹1,00,000*</span> <span class="old-price">₹1,25,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Women 1: Singapore -->
+                <div class="kesari-card package-card" data-search="women ladies singapore shopping city safe group mix perfect">
+                    <div class="duration-badge">5N | 6D</div>
+                    <div class="card-img" style="background-image: url('assets/women_singapore.png')"></div>
+                    <div class="card-info">
+                        <h3>Singapore – The Perfect Mix</h3>
+                        <p class="tour-meta">Women's Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹3,31,000*</span> <span class="old-price">₹4,14,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Women 2: Dubai -->
+                <div class="kesari-card package-card" data-search="women ladies dubai luxury shopping heaven city safe group middle east">
+                    <div class="duration-badge">6N | 7D</div>
+                    <div class="card-img" style="background-image: url('assets/women_dubai.png')"></div>
+                    <div class="card-info">
+                        <h3>Dubai – Luxury + Shopping Heaven</h3>
+                        <p class="tour-meta">Women's Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹3,03,500*</span> <span class="old-price">₹3,79,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Women 3: Goa -->
+                <div class="kesari-card package-card" data-search="women ladies goa chill flea market beach nightlife safe group india">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/women_goa.png')"></div>
+                    <div class="card-info">
+                        <h3>Goa – Chill + Flea Markets</h3>
+                        <p class="tour-meta">Women's Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹70,000*</span> <span class="old-price">₹87,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Women 4: Mumbai -->
+                <div class="kesari-card package-card" data-search="women ladies mumbai shopping luxury cafes city safe group india">
+                    <div class="duration-badge">2N | 3D</div>
+                    <div class="card-img" style="background-image: url('assets/women_mumbai.png')"></div>
+                    <div class="card-info">
+                        <h3>Mumbai – Shopping + Luxury + Cafés</h3>
+                        <p class="tour-meta">Women's Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹62,000*</span> <span class="old-price">₹77,500*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Women 5: Pondicherry -->
+                <div class="kesari-card package-card" data-search="women ladies pondicherry calm boutique shopping relaxing serene architecture india">
+                    <div class="duration-badge">4N | 5D</div>
+                    <div class="card-img" style="background-image: url('assets/women_pondicherry.png')"></div>
+                    <div class="card-info">
+                        <h3>Pondicherry – Calm + Boutique Shopping</h3>
+                        <p class="tour-meta">Women's Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹88,000*</span> <span class="old-price">₹1,10,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Women 6: Jaipur -->
+                <div class="kesari-card package-card" data-search="women ladies jaipur royal ethnic shopping heritage palaces india">
+                    <div class="duration-badge">3N | 4D</div>
+                    <div class="card-img" style="background-image: url('assets/women_jaipur.png')"></div>
+                    <div class="card-info">
+                        <h3>Jaipur – Royal + Ethnic Shopping</h3>
+                        <p class="tour-meta">Women's Special</p>
+                        <hr>
+                        <div class="card-footer">
+                            <div class="price-box">
+                                <span class="starts-from">All inclusive price starts</span>
+                                <span class="price">₹84,000*</span> <span class="old-price">₹1,05,000*</span>
+                            </div>
+                            <button class="book-btn">Book Online</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="noSpecialResults" style="display:none; text-align:center; padding: 20px; font-size:18px;">
+                <p>No matching speciality packages found.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legacy Section Inspired by Kesari -->
+    <section class="legacy-section pt-50 pb-50 text-center">
+        <div class="container">
+            <h2>Our Legacy of Unforgettable Journeys</h2>
+            <p>Trusted by thousands, crafting memories for a lifetime.</p>
+            
+            <div class="legacy-stats">
+                <div class="stat-box">
+                    <h3>10,00,000+</h3>
+                    <p>Happy Guests</p>
+                </div>
+                <div class="stat-box">
+                    <h3>41</h3>
+                    <p>Years of Experience</p>
+                </div>
+                <div class="stat-box">
+                    <h3>2,00,000+</h3>
+                    <p>Tours Completed</p>
+                </div>
+                <div class="stat-box">
+                    <h3>400+</h3>
+                    <p>Tour Leaders</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="kesari-footer pt-50 pb-50">
+        <div class="container text-center">
+            <div style="margin-bottom: 15px;">
+                <img src="assets/shubsafar_logo.png" alt="ShubSafar Logo" style="height:90px; width:90px; object-fit:cover; border-radius:50%; outline: 3px solid white; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
+            </div>
+            <p>&copy; 2026 ShubSafar Tours & Travels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Login/Register Modal -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2>Be part of our growing family!</h2>
+                <p>Register or login to securely book your amazing holiday deal.</p>
+            </div>
+            
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="login">Login</button>
+                <button class="tab-btn" data-tab="register">Register</button>
+            </div>
+
+            <form id="loginForm" class="auth-form active">
+                <div class="input-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required placeholder="Email Address *">
+                </div>
+                <div class="input-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required placeholder="Password *">
+                </div>
+                <button type="submit" class="kesari-btn-red" id="loginSubmit">Submit</button>
+            </form>
+
+            <form id="registerForm" class="auth-form">
+                <div class="input-group">
+                    <label for="regName">Full Name</label>
+                    <input type="text" id="regName" required placeholder="First Name *">
+                </div>
+                <div class="input-group">
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" required placeholder="Email Address *">
+                </div>
+                <div class="input-group">
+                    <label for="regPhone">Phone Number</label>
+                    <input type="tel" id="regPhone" required placeholder="Mobile Number *">
+                </div>
+                <div class="input-group">
+                    <label for="regPassword">Password</label>
+                    <input type="password" id="regPassword" required placeholder="Create Password *">
+                </div>
+                <button type="submit" class="kesari-btn-red" id="regSubmit">Join Us</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- High-Fidelity Quick Info Feature Modal -->
+    <div id="quickInfoModal" class="modal">
+        <div class="modal-content detailed-modal-outer">
+            <!-- Close button floating over hero -->
+            <span class="close-btn" style="z-index: 100; font-size:32px; color:white; background:rgba(0,0,0,0.4); border-radius:50%; width:40px; height:40px; display:flex; align-items:center; justify-content:center; top:20px; right:20px; transition: 0.3s;" id="quickInfoClose">&times;</span>
+            
+            <!-- Hero Header -->
+            <div class="modal-header-hero" id="quickInfoHero">
+                <div class="hero-text">
+                    <div id="quickInfoTags" style="margin-bottom: 15px;">
+                        <span class="badge badge-duration" id="quickInfoDuration">4N | 5D</span>
+                        <span class="badge badge-location" id="quickInfoLocation">Destination</span>
+                    </div>
+                    <h2 id="quickInfoTitle">Destination Name</h2>
+                </div>
+            </div>
+
+            <!-- Scrollable Body -->
+            <div class="modal-body-scroll">
+                <div class="modal-layout-grid">
+                    
+                    <!-- Left: Overview & Timeline -->
+                    <div class="modal-left-col">
+                        <div class="info-shadow-box">
+                            <h3>Tour Overview</h3>
+                            <p id="quickInfoDesc">Detailed package description will appear here procedurally.</p>
+                        </div>
+
+                        <div class="info-shadow-box">
+                            <h3>Package Inclusions</h3>
+                            <ul class="incl-grid" id="quickInfoInclusions">
+                                <li><i class="fas fa-hotel"></i> Premium 4-Star Hotels</li>
+                                <li><i class="fas fa-utensils"></i> All Meals Included (B, L, D)</li>
+                                <li><i class="fas fa-bus"></i> AC Volvo/Car Transfers</li>
+                                <li><i class="fas fa-camera"></i> Guided Sightseeing</li>
+                                <li><i class="fas fa-ticket-alt"></i> Entry Tickets Included</li>
+                                <li style="color:#aaa;"><i class="fas fa-plane"></i> Flight Tickets (Extra)</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-shadow-box">
+                            <h3>Tour Itinerary</h3>
+                            <div class="modal-timeline" id="quickInfoTimeline">
+                                <!-- Days injected here -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Sticky Sidebar -->
+                    <div class="modal-right-col">
+                        <div class="booking-side-card">
+                            <div class="side-price-header">
+                                <span>Starts From</span>
+                                <h4 id="quickInfoPrice">₹45,000*</h4>
+                            </div>
+                            <div class="side-content">
+                                <p style="font-size: 13px; color: #666; margin-bottom: 15px;">Experience the best of this region with our expertly crafted tour package. Secure your spot today.</p>
+                                <button class="side-btn-huge" id="quickInfoBookBtn">Proceed to Book</button>
+                                <p style="text-align:center; font-size: 11px; color: #999;">No hidden charges. Secure checkout.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Experts Modal directly linked to Book Expert Button -->
+    <div id="expertModal" class="modal">
+        <div class="modal-content text-center">
+            <span class="close-btn" id="expertClose">&times;</span>
+            <div class="logo-circle" style="margin:0 auto 10px;"><h2>SS</h2></div>
+            <h2 style="color:var(--primary-red); margin-bottom:10px;">Talk To Our Experts</h2>
+            <p>Call us toll-free to customize your next dream vacation.</p>
+            <h1 style="margin:20px 0; color:var(--dark-blue); font-size:36px;"><i class="fas fa-phone-alt"></i> 88844 47931</h1>
+            <p style="color:var(--text-gray);">Lines open 24/7</p>
+        </div>
+    </div>
+
+    <script src="js/toursData.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
